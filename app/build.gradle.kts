@@ -28,7 +28,7 @@ dependencies {
     runtimeDownloadOnlyApi("com.fasterxml.jackson.module:jackson-module-kotlin:2.16.0")
     implementation("org.slf4j:slf4j-simple:2.0.9")
     runtimeDownloadOnlyApi("io.javalin:javalin:6.0.0-SNAPSHOT")
-    runtimeDownloadOnlyApi("com.github.ben-manes.caffeine:caffeine:3.1.8")
+    runtimeDownloadOnlyApi("com.github.ben-manes.caffeine:caffeine:3.3.1")
     runtimeDownloadOnlyApi("org.spongepowered:configurate-jackson:4.2.0-SNAPSHOT")
     runtimeDownloadOnlyApi("org.spongepowered:configurate-hocon:4.2.0-SNAPSHOT")
     implementation(libs.gremlin.runtime)
